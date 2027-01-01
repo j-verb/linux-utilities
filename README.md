@@ -16,6 +16,6 @@ developer productivity tools.
 | [Project Workspace Initializer](https://github.com/j-verb/Project-Workspace-Initializer) | Automated project directory creation |
 | [Codelex](https://github.com/j-verb/codelex.git) | Full fledged code dictionary for Go Python Rust Bash and SQL |
 | [Schemalens](https://github.com/j-verb/schemalens.git) | Schema info and visualization app |
-| [DbDiff](https://github.com/j-verb/schemalens.gitd) | A keyboard-first SQLite and PostgreSQL schema comparison tool |
-| [https://github.com/j-verb/queryvault.git] | A keyboard-first SQL reference and personal snippet library for the terminal. Part of the same workflow as Codelex, SchemaLens, Linux-Explorer and DBDiff. |
-| [https://github.com/j-verb/code-rain.git] | A lightweight, customizable terminal animation written entirely in Bash. |
+| [DbDiff](https://github.com/j-verb/schemalens.git) | A keyboard-first SQLite and PostgreSQL schema comparison tool |
+| [QueryVault] (https://github.com/j-verb/queryvault.git) | A keyboard-first SQL reference and personal snippet library for the terminal. Part of the same workflow as Codelex, SchemaLens, Linux-Explorer and DBDiff. |
+| [Code-Rain] (https://github.com/j-verb/code-rain.git) | A lightweight, customizable terminal animation written entirely in Bash. |
